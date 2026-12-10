@@ -46,7 +46,7 @@
 
 [18 - Git tag](#git-tag)
 
-[19 -  Save changes temporary without commit](#git-stash)
+[19 - Save changes temporary without commit](#git-stash)
 
 
 [20 - Restore changes in specific point](#git-restore)
