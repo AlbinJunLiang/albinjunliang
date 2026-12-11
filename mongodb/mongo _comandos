@@ -1,0 +1,15 @@
+docker pull mongo:latest
+
+docker run -d \
+  --name mongodb \
+  -p 27017:27017 \
+  -v mongodb_data:/data/db \
+  -e MONGO_INITDB_ROOT_USERNAME=admin \
+  -e MONGO_INITDB_ROOT_PASSWORD=admin123 \
+  mongo:latest
+
+  
+  docker exec -it mongodb mongosh \
+  -u admin \
+  -p admin123 \
+  --authenticationDatabase admin
